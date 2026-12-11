@@ -41,14 +41,6 @@ Actualmente estoy cursando el **Máster en Big Data e Inteligencia Artificial en
 
 ## 📜 Certificaciones
 <p float="left">
-  <a href="https://learn.microsoft.com/en-us/users/christiansalguerovaras/credentials/e7cbab5ef96c4c4d" target="_blank" rel="noopener noreferrer">
-    <picture>
-      <img height="115" width="115" src="images/cert-microsoft-dp-800.png" alt="DP-800: SQL AI Developer Associate" title="DP-800: SQL AI Developer Associate" />
-    </picture>
-  </a>
-  <a href="https://learn.microsoft.com/en-us/users/christiansalguerovaras/credentials/6bd87ff11fe10267" target="_blank" rel="noopener noreferrer">
-    <picture>
-      <img height="115" width="115" src="images/cert-microsoft-dp-750.png" alt="DP-750: Azure Databricks Data Engineer Associate" title="DP-750: Azure Databricks Data Engineer Associate" />
-    </picture>
-  </a>
+  <a href="https://learn.microsoft.com/en-us/users/christiansalguerovaras/credentials/e7cbab5ef96c4c4d" target="_blank" rel="noopener noreferrer"><img height="115" width="115" src="images/cert-microsoft-dp-800.png" alt="DP-800: SQL AI Developer Associate" title="DP-800: SQL AI Developer Associate" /></a>
+  <a href="https://learn.microsoft.com/en-us/users/christiansalguerovaras/credentials/6bd87ff11fe10267" target="_blank" rel="noopener noreferrer"><img height="115" width="115" src="images/cert-microsoft-dp-750.png" alt="DP-750: Azure Databricks Data Engineer Associate" title="DP-750: Azure Databricks Data Engineer Associate" /></a>
 </p>
